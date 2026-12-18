@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./assets/profile-banner.png" width="100%" alt="Zarshad Hussain Cybersecurity Banner"/>
+  <img src="./assets/af69cf3b-cd0b-4120-a4d4-59217af7150f.png" width="100%" alt="Zarshad Hussain Cybersecurity Banner"/>
 </p>
 
 <h1 align="center"> 
