@@ -3,96 +3,116 @@
   <img src="./assets/af69cf3b-cd0b-4120-a4d4-59217af7150f.png" width="100%" alt="Zarshad Hussain Cybersecurity Banner"/>
 </p>
 
-<h1 align="center"> 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=65&lines=Zarshad+Hussain;Aspiring+Cybersecurity+Professional;Learn+%7C+Practice+%7C+Secure" />
-</h1>
+## 👨‍💻 About Me
 
-<h3 align="center">🎓 BS Computer Science Student | 🔐 Cybersecurity Enthusiast</h3>
+Hello! I'm **Zarshad Hussain**, a BS Computer Science student with a growing interest in **Cybersecurity, Networking, and Information Security**.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-0078D4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Interest-Network_Security-00A86B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Learning-Linux-orange?style=for-the-badge"/>
+I'm focused on building strong technical foundations through practical learning, programming, and hands-on experimentation.
+
+- 🔐 Exploring cybersecurity and ethical hacking fundamentals.
+- 🌐 Learning computer networking and network security.
+- 🐧 Developing Linux and operating system skills.
+- 💻 Practicing programming and problem-solving.
+- 🎯 Working towards a career in cybersecurity.
+
+---
+
+## 🛡️ Areas of Interest
+
+<p>
+  <img src="https://img.shields.io/badge/Network_Security-0A66C2?style=for-the-badge&logo=cisco&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ethical_Hacking-111827?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Information_Security-075985?style=for-the-badge&logo=proton&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=FCC624"/>
+  <img src="https://img.shields.io/badge/Vulnerability_Assessment-164E63?style=for-the-badge&logo=owasp&logoColor=white"/>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 💻 Technical Skills & Tools
 
-Hello! I'm Zarshad Hussain, a BS Computer Science student interested in cybersecurity, networking, and information security.
+### Programming Languages
 
-- 🔐 Exploring Cybersecurity and Ethical Hacking
-- 🌐 Building foundations in Computer Networking
-- 🐧 Learning Linux and system administration
-- 💻 Practicing programming and problem-solving
-- 🎯 Working towards becoming a Cybersecurity Professional
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
 
-## 🛡️ Areas of Interest
+### Networking & Operating Systems
 
-- Network Security
-- Ethical Hacking
-- Information Security
-- Linux Administration
-- Vulnerability Assessment
-- Security Fundamentals
+<p>
+  <img src="https://img.shields.io/badge/Computer_Networking-1572B6?style=for-the-badge&logo=cisco&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+</p>
 
-## 💻 Technical Skills
+### Development & Productivity Tools
 
-**Programming Languages**
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
+</p>
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Networking & Operating Systems**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-
-**Development Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+---
 
 ## 📚 Currently Learning
 
-- Cybersecurity Fundamentals
-- Linux Command Line
-- Network Security
-- Ethical Hacking Fundamentals
+| Area | Learning Focus |
+|---|---|
+| Cybersecurity | Security fundamentals and ethical hacking |
+| Networking | TCP/IP, network protocols and network security |
+| Linux | Command line and system administration |
+| Information Security | Security concepts and vulnerability awareness |
+
+---
 
 ## 🚀 Projects
 
 ### NutriScan AI
-An academic Android application focused on food scanning and nutrition analysis.
+An academic Android application developed as part of my university coursework, focused on food scanning and nutrition analysis.
 
-[View Repository](https://github.com/ZarshadHussain/NutriScan-AI)
+[![View Project](https://img.shields.io/badge/Explore_NutriScan_AI-0078D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZarshadHussain/NutriScan-AI)
+
+---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZarshadHussain&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZarshadHussain&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ZarshadHussain&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZarshadHussain&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
-## 🔥 Contribution Activity
+## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ZarshadHussain&theme=tokyonight&hide_border=true" width="90%"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=ZarshadHussain&theme=tokyonight&hide_border=true"/>
 </p>
 
+## 📈 Contribution Activity
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZarshadHussain&theme=tokyo-night&hide_border=true" width="100%"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ZarshadHussain&theme=tokyo-night&hide_border=true&area=true"/>
 </p>
 
 ---
 
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/ZarshadHussain">
+    <img src="https://img.shields.io/badge/GitHub-ZarshadHussain-181717?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
 <h3 align="center">⚡ Learn Continuously • Practice Consistently • Build Responsibly</h3>
 
 <p align="center">
-  <i>Building my skills, one step at a time.</i>
+  <i>Building knowledge today. Securing tomorrow.</i>
 </p>
